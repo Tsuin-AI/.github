@@ -1,4 +1,4 @@
-# Hello, TwinWorld 👯🏼‍♀️
+# Hello, TwinWorld 👯
 
 <img width="2880" height="1620" alt="12 12  shibasuke-movie-clips (1)" src="https://github.com/user-attachments/assets/973cfb6c-7085-43fa-9184-651421e931fd" />
 
